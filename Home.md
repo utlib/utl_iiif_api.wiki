@@ -1,3 +1,36 @@
-*  [Introduction]()
-*  [Integration with IIIF Presentation API v2.1]()
-*  [Integration with IIIF Discovery]()
+# Introduction
+*  The purpose of this API is to enable communication between defined IIIF-compliant image stores and standard tools and will therefore support portability of information among applications. 
+*  Within our institution, the API will be primarily used to store IIIF Collections & Manifests generated from various library collections sites. In addition to that,
+  * it will be used by an OA and IIIF-compliant Omeka image viewer and annotator plugin as well as support an OA import/export Omeka plugin and
+  * it will support a series of experiments with a collation application ([Viscoll](https://viscoll.library.utoronto.ca/dashboard)) that will support manuscript scholars’ needs to visualize the physical construction of codices. 
+
+# [User Endpoints]()
+*  [Administration]()
+*  [Authentication]()
+
+# [IIIF Presentation Endpoints]()
+*  [Manage Collections]()
+*  [Manage Manifests]()
+*  [Manage Sequences]()
+*  [Manage Ranges]()
+*  [Manage Canvases]()
+*  [Manage Annotations]()
+*  [Manage Annotation Lists]()
+*  [Manage Layers]()
+*  [Manage Resources]()
+
+# [IIIF Discovery Endpoints]()
+*  [Discovery Collection]()
+*  [Discovery Page]()
+*  [Manage Activities]()
+
+# [IIIF Search Endpoints]()
+*  [Search Collections]()
+*  [Search Manifests]()
+*  [Search Sequences]()
+*  [Search Ranges]()
+*  [Search Canvases]()
+*  [Search Annotations]()
+*  [Search Annotation Lists]()
+*  [Search Layers]()
+*  [Search Resources]()
