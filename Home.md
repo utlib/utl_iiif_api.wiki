@@ -9,7 +9,7 @@
 *  [Administration]()
 *  [Authentication]()
 
-# [IIIF Presentation Endpoints]()
+# [Presentation Endpoints]()
 *  [Manage Collections]()
 *  [Manage Manifests]()
 *  [Manage Sequences]()
@@ -20,12 +20,12 @@
 *  [Manage Layers]()
 *  [Manage Resources]()
 
-# [IIIF Discovery Endpoints]()
+# [Discovery Endpoints]()
 *  [Discovery Collection]()
 *  [Discovery Page]()
 *  [Manage Activities]()
 
-# [IIIF Search Endpoints]()
+# [Search Endpoints]()
 *  [Search Collections]()
 *  [Search Manifests]()
 *  [Search Sequences]()
