@@ -15,4 +15,4 @@
  * An admin user can update the object which multiple staff users wants to share by performing a `PUT` for that object and updating the `ownedBy` internal field. The `ownedBy` is a list of staff `usernames` who have authenticated access to that object. 
 
 * How to block access to an object from all staff users ?
- * An admin user can update the `ownedBy` field to be an empty list. This will make this object editable only by an admin user. 
+ * An admin user can update the `ownedBy` field to be an empty list. This will make the object editable only by an admin user. 
