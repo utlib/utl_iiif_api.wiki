@@ -15,7 +15,7 @@
 # IIIF Presentation API Endpoints
 *  [Manage Collections](manage-collections)
 *  [Manage Manifests](manage-manifests)
-*  [Manage Sequences](manage-manifests)
+*  [Manage Sequences](manage-sequences)
 *  [Manage Ranges](manage-ranges)
 *  [Manage Canvases](manage-canvases)
 *  [Manage Annotations](manage-annotations)
