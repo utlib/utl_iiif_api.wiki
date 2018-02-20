@@ -53,3 +53,21 @@ IIIF Reference: http://iiif.io/api/presentation/2.1/#collection
 * A collection can be updated by sending a `PUT` request to `/collections/{name}` with fields that need to be updated. 
 * Updating a collection without any of its sub-collections or manifests would have not affect its children unless the `@id` is being changed. In this case, an internal update will be performed on all of its children to update their `belongsTo` values. 
 * Suppose any of the sub-collection or manifest does not exist, those objects will be created with new values from this request. Those objects will also be updated to have their `belongsTo` field to contain this new collection `@id`. 
+
+## Delete a Collection
+* A collection can be deleted by sending a `DELETE` request to `/collections/{name}`. **Beware** that this will also delete all sub-collections and manifests under this collection recursively.  
+
+## View Top Level Collection
+* The top level UofT collection can be viewed at `/collections`. This lists all sub-collections and manifests that have their `belongsTo` field to an empty list. 
+
+## View a Collection
+* A single collection can be viewed at `/collections/{name}`. This lists all sub-collections and manifests that have the requested collection `@id` in their `belongsTo` field. 
+
+
+## FAQ
+* How to hide a specific sub-collection or manifest when viewing a collection ?
+ * this can be achieved by sending a `PUT` request to the object that needs to be hidden by updating the `hidden` property to `true`. 
+```json
+{"collection: {"hidden": true}} or {"manifest: {"hidden": true}}
+```
+ 
