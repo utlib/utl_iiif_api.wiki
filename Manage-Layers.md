@@ -51,3 +51,10 @@ IIIF Reference: http://iiif.io/api/presentation/2.1/#layer
  ``` 
 {"annotationList: {"hidden": true}}
 ```
+* How to change the order of sub-annotationLists of a parent layer?
+ * This can be achieved by sending a `PUT` request to the parent layer with the correct order of `@id`s for sub-annotationLists.
+ * This would auto-update the `order` field of all the sub-annotationLists. 
+
+```json
+{"layer": {"otherContent": [{"@id": "id-of-annotationList-1"}, {"@id": "id-of-annotationList-2"}]}}
+```
