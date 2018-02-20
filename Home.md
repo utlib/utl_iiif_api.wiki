@@ -8,6 +8,10 @@
 # Interactive Documentation
 * https://iiif.library.utoronto.ca/presentation/v2
 
+# Application Settings
+* Auto Generating `@id`
+* Handling Requests in Queue
+
 # User Endpoints
 *  [Administration](administration)
 *  [Authentication](authentication)
