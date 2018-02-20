@@ -9,8 +9,8 @@
 * https://iiif.library.utoronto.ca/presentation/v2
 
 # Application Settings
-* Auto Generating `@id`
-* Handling Requests in Queue
+* [Auto Generating `@id`](auto-generate-id)
+* [Handling Requests in Queue](handle-request-queue)
 
 # User Endpoints
 *  [Administration](administration)
