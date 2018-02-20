@@ -46,3 +46,7 @@ IIIF Reference: http://iiif.io/api/presentation/2.1/#image-resources
 
 ## View an Annotation
 * A single annotation can be viewed at `/{identifier}/annotation/{name}`.
+
+## FAQ
+* How to create an annotation without an `@id`?
+ * A `POST` with no `@id` in the request body will auto-generate a unique UUID `name` for that object with the provided `identifier`.
