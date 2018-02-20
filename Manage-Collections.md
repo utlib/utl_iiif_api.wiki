@@ -1,10 +1,11 @@
 # Table of Contents
 
 * [Create a Collection](#create-a-collection)
-* [The Viscoll Collation Workspace](#the-viscoll-collation-workspace)
-* [Making a Selection](#making-a-selection)
-* [Adding and Deleting Groups](#adding-and-deleting-groups)
-* [Adding and Deleting Leaves](#adding-and-deleting-leaves)
+* [Update a Collection](#update-a-collection)
+* [Delete a Collection](#delete-a-collection)
+* [View Top Level Collection](#view-top-level-collection)
+* [View a Collection](#view-a-collection)
+* [FAQ](#faq)
 
 IIIF Reference: http://iiif.io/api/presentation/2.1/#collection
 
