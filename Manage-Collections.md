@@ -46,12 +46,12 @@ IIIF Reference: http://iiif.io/api/presentation/2.1/#collection
 ```
  * This would create the collection `to-p` and also create all of its sub-collections and manifests provided. 
  * Each sub-collection and manifest will have an upward link to this collection defined in their `belongsTo` field with this collection `@id`.
- * The new collection will also have a list of `@id`s in its `children` field. This value along with the `belongsTo` are later used to re-construct the collection on when viewing. 
+ * The new collection will also have a list of `@id`s in its `children` field. This value along with the `belongsTo` are later used to re-construct the collection when viewing. 
 * Suppose any of the sub-collection or manifest already exists, those objects will be updated with any new values from this request. Those objects will also be updated to have their `belongsTo` field to contain this new collection `@id`. 
 
 ## Update a Collection
 * A collection can be updated by sending a `PUT` request to `/collections/{name}` with fields that need to be updated. 
-* Updating a collection without any of its sub-collections or manifests would have not affect its children unless the `@id` is being changed. In this case, an internal update will be performed on all of its children to update their `belongsTo` values. 
+* Updating a collection without any of its sub-collections or manifests in the request body would not affect its children unless the `@id` is being changed. In this case, an internal update will be performed on all of its children to update their `belongsTo` values. 
 * Suppose any of the sub-collection or manifest does not exist, those objects will be created with new values from this request. Those objects will also be updated to have their `belongsTo` field to contain this new collection `@id`. 
 
 ## Delete a Collection
@@ -66,7 +66,7 @@ IIIF Reference: http://iiif.io/api/presentation/2.1/#collection
 
 ## FAQ
 * How to hide a specific sub-collection or manifest when viewing a collection ?
- * this can be achieved by sending a `PUT` request to the object that needs to be hidden by updating the `hidden` property to `true`. 
+ * This can be achieved by sending a `PUT` request to the object that needs to be hidden by updating the `hidden` property to `true`. 
 ```json
 {"collection: {"hidden": true}} or {"manifest: {"hidden": true}}
 ```
