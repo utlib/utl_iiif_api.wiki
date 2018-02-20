@@ -1,3 +1,5 @@
+Reference: https://iiif.library.utoronto.ca/presentation/v2/#!/Sequence/SequenceByItemGet
+
 # Table of Contents
 
 * [Create a Sequence](#create-a-sequence)
