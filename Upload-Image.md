@@ -1,0 +1,1 @@
+Reference: https://iiif.library.utoronto.ca/presentation/v2/#!/IIIF_Image_API/UploadImage
