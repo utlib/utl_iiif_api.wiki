@@ -1,4 +1,3 @@
-# User Administration
 * The API supports two levels of User management. 
  * Admin User
  * Staff User
