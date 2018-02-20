@@ -125,3 +125,10 @@ IIIF Reference: http://iiif.io/api/presentation/2.1/#manifest
  ``` 
 {"sequence: {"hidden": true}} or {"range: {"hidden": true}}
 ```
+* How to change the order of sub-sequences or ranges of a parent manifest?
+ * This can be achieved by sending a `PUT` request to the parent manifest with the correct order of `@id`s for sub-sequences and ranges.
+ * This would auto-update the `order` field of all the sub-sequences and ranges. 
+
+```json
+{"manifest": {"sequences": [{"@id": "id-of-sequence-1"}, {"@id": "id-of-sequence-2"}], "structures": [{"@id": "id-of-range-1"}, {"@id": "id-of-range-2"}]}}
+```
