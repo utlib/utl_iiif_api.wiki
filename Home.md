@@ -6,7 +6,7 @@
   * it will support a series of experiments with a collation application ([Viscoll](https://viscoll.library.utoronto.ca/dashboard)) that will support manuscript scholars’ needs to visualize the physical construction of codices. 
 
 # [User Endpoints]()
-*  [Administration]()
+*  [Administration](administration)
 *  [Authentication]()
 
 # [IIIF Presentation API Endpoints]()
