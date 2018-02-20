@@ -8,11 +8,11 @@
 # Interactive Documentation
 * https://iiif.library.utoronto.ca/presentation/v2
 
-# [User Endpoints]()
+# User Endpoints
 *  [Administration](administration)
 *  [Authentication](authentication)
 
-# [IIIF Presentation API Endpoints]()
+# IIIF Presentation API Endpoints
 *  [Manage Collections](manage-collections)
 *  [Manage Manifests](manage-manifests)
 *  [Manage Sequences](manage-manifests)
@@ -22,24 +22,15 @@
 *  [Manage Annotation Lists](manage-annotationLists)
 *  [Manage Layers](manage-layers)
 
-# [IIIF Discovery API Endpoints]()
+# IIIF Discovery API Endpoints
 *  [Discovery Collection](discovery-collection)
 *  [Discovery Page](discovery-page)
 *  [Manage Activities](activities)
 
-# [IIIF Search Endpoints]()
+# IIIF Search Endpoints
 *  [Search Annotations Within a Manifest](iiif-search-within-manifest)
 
-# [IIIF Image Endpoints]()
+# IIIF Image Endpoints
 *  [Upload Images](upload-image)
 
-# [Search Endpoints]()
-*  [Search Collections](search-collections)
-*  [Search Manifests](search-manifests)
-*  [Search Sequences](search-sequences)
-*  [Search Ranges](search-ranges)
-*  [Search Canvases](search-canvases)
-*  [Search Annotations](search-annotations)
-*  [Search Annotation Lists](search-annotationLists)
-*  [Search Layers](search-layers)
-*  [Search Activities](search-activities)
+# [Search Endpoints](search-objects)
