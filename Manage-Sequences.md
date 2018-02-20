@@ -55,7 +55,7 @@ IIIF Reference: http://iiif.io/api/presentation/2.1/#sequence
 * A sequence can be deleted by sending a `DELETE` request to `/{identifier}/sequence/{name}`. **Beware** that this will also delete all sub-canvases under this sequence recursively.  
 
 ## View a Sequence
-* A single sequence can be viewed at `/{identifier}/sequence/{name}`. This lists all sub-collections and manifests that have the requested manifest `@id` in their `belongsTo` field. 
+* A single sequence can be viewed at `/{identifier}/sequence/{name}`. This lists all sub-canvases that have the requested sequence `@id` in their `belongsTo` field. 
 
 
 ## FAQ
