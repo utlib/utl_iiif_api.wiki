@@ -59,26 +59,26 @@ IIIF Reference: http://iiif.io/api/presentation/2.1/#canvas
   }
 }
 ```
- * This would create the sequence for the identifier `book1` with name `p5` and also create all of its provided sub-annotations recursively. 
- * Each sub-annotation will have an upward link to this canvas defined in their `belongsTo` field with this canvas `@id`.
+ * This would create the sequence for the identifier `book1` with name `p5` and also create all of its provided sub-annotations and annotationLists recursively. 
+ * Each sub-annotation and annotationList will have an upward link to this canvas defined in their `belongsTo` field with this canvas `@id`.
  * The new canvas will also have a list of `@id`s in its `children` field. This value along with the `belongsTo` are later used to re-construct the canvas when viewing. 
-* Suppose any of the sub-annotation already exists, those objects will be updated with any new values from this request. Those objects will also be updated to have their `belongsTo` field to contain this new canvas `@id`. 
+* Suppose any of the sub-annotation or annotationList already exists, those objects will be updated with any new values from this request. Those objects will also be updated to have their `belongsTo` field to contain this new canvas `@id`. 
 
 ## Update a Canvas
 * A canvas can be updated by sending a `PUT` request to `/{identifier}/canvas/{name}` with fields that need to be updated. 
-* Updating a canvas without any of its sub-annotations in the request body would not affect its children unless the `@id` is being changed. In this case, an internal update will be performed on all of its children to update their `belongsTo` values. 
-* Suppose any of the sub-annotation does not exist, those objects will be created with new values from this request. Those objects will also be updated to have their `belongsTo` field to contain this new canvas `@id`. 
+* Updating a canvas without any of its sub-annotations or annotationLists in the request body would not affect its children unless the `@id` is being changed. In this case, an internal update will be performed on all of its children to update their `belongsTo` values. 
+* Suppose any of the sub-annotation or annotationList does not exist, those objects will be created with new values from this request. Those objects will also be updated to have their `belongsTo` field to contain this new canvas `@id`. 
 
 ## Delete a Canvas
-* A canvas can be deleted by sending a `DELETE` request to `/{identifier}/canvas/{name}`. **Beware** that this will also delete all sub-annotations under this canvas recursively.  
+* A canvas can be deleted by sending a `DELETE` request to `/{identifier}/canvas/{name}`. **Beware** that this will also delete all sub-annotations and annotationLists under this canvas recursively.  
 
 ## View a Canvas
-* A single canvas can be viewed at `/{identifier}/canvas/{name}`. This lists all sub-annotations that have the requested canvas `@id` in their `belongsTo` field. 
+* A single canvas can be viewed at `/{identifier}/canvas/{name}`. This lists all sub-annotations and annotationLists that have the requested canvas `@id` in their `belongsTo` field. 
 
 
 ## FAQ
-* How to hide a specific sub-annotation when viewing a canvas ?
+* How to hide a specific sub-annotation or annotationList when viewing a canvas ?
  * This can be achieved by sending a `PUT` request to the object that needs to be hidden by updating the `hidden` property to `true`. 
  ``` 
-{"annotation: {"hidden": true}}
+{"annotation: {"hidden": true}} or {"annotationList: {"hidden": true}}
 ```
