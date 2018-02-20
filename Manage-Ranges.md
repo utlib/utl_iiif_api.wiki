@@ -63,3 +63,11 @@ IIIF Reference: http://iiif.io/api/presentation/2.1/#range
  ``` 
 {"canvas: {"hidden": true}} or "range: {"hidden": true}}
 ```
+* How to change the order of sub-canvases or ranges of a parent range?
+ * This can be achieved by sending a `PUT` request to the parent range with the correct order of `@id`s for sub-canvases and ranges.
+ * This would auto-update the `order` field of all the sub-canvases and ranges. 
+ * It is important to update the `members` property rather than the individual `canvases` and `ranges` property.
+
+```json
+{"range": {"members": [{"@id": "id-of-canvas-1"}, {"@id": "id-of-range-2"}]}}
+```
