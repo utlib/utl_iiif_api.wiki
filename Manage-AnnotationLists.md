@@ -66,3 +66,10 @@ IIIF Reference: http://iiif.io/api/presentation/2.1/#annotation-list
  ``` 
 {"annotation: {"hidden": true}}
 ```
+* How to change the order of sub-annotations of a parent annotationList?
+ * This can be achieved by sending a `PUT` request to the parent annotationList with the correct order of `@id`s for sub-annotations.
+ * This would auto-update the `order` field of all the sub-annotations. 
+
+```json
+{"annotationList": {"resources": [{"@id": "id-of-annotation-1"}, {"@id": "id-of-annotation-2"}]}}
+```
