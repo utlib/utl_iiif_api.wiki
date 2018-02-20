@@ -1,7 +1,7 @@
 # User Administration
 * The API supports two levels of User management. 
-** Admin User
-** Staff User
+ * Admin User
+ * Staff User
 
 ## Admin Users
 * Admin users have full access to perform any authenticated requests on any objects in the database. These include `POST`, `PUT` and `DELETE`. 
