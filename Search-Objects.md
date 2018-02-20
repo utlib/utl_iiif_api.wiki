@@ -1,3 +1,5 @@
+Reference: https://iiif.library.utoronto.ca/presentation/v2/#!/Search/SearchCollectionGet
+
 All IIIF objects can be searched via a `GET` request with `query` parameters.
 
 The search will perform a `Case insensitive` `contains in` query. 
