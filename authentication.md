@@ -1,3 +1,5 @@
+* Reference: https://iiif.library.utoronto.ca/presentation/v2/#!/Authentication/LoginPost
+
 ## Login
 * Any user can login by sending a `POST` request to `/login` with the required parameters (`username`, `password`).
 * Upon successful login, a `token` will be given. Users can use this token in the request header to perform any authenticated access.
