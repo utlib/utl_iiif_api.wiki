@@ -80,7 +80,7 @@ IIIF Reference: http://iiif.io/api/presentation/2.1/#collection
 {"collection: {"hidden": true}} or {"manifest: {"hidden": true}}
 ```
 * How to change the order of sub-collections or manifests of a parent collection?
- * This can be achieved by sending a `PUT` request to the parent collection with the correct order of `@id`s for sub-collections and manifets.
+ * This can be achieved by sending a `PUT` request to the parent collection with the correct order of `@id`s for sub-collections and manifests.
  * This would auto-update the `order` field of all the sub-collections and manifests. 
 
 ```json
