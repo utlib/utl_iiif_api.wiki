@@ -9,7 +9,7 @@
 *  [Administration]()
 *  [Authentication]()
 
-# [Presentation Endpoints]()
+# [IIIF Presentation API Endpoints]()
 *  [Manage Collections]()
 *  [Manage Manifests]()
 *  [Manage Sequences]()
@@ -18,12 +18,17 @@
 *  [Manage Annotations]()
 *  [Manage Annotation Lists]()
 *  [Manage Layers]()
-*  [Manage Resources]()
 
-# [Discovery Endpoints]()
+# [IIIF Discovery API Endpoints]()
 *  [Discovery Collection]()
 *  [Discovery Page]()
 *  [Manage Activities]()
+
+# [IIIF Search Endpoints]()
+*  [Search Annotations Within a Manifest]()
+
+# [IIIF Image Endpoints]()
+*  [Upload Images]()
 
 # [Search Endpoints]()
 *  [Search Collections]()
@@ -34,4 +39,3 @@
 *  [Search Annotations]()
 *  [Search Annotation Lists]()
 *  [Search Layers]()
-*  [Search Resources]()
