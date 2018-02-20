@@ -64,3 +64,10 @@ IIIF Reference: http://iiif.io/api/presentation/2.1/#sequence
  ``` 
 {"canvas: {"hidden": true}}
 ```
+* How to change the order of sub-canvases of a parent sequence?
+ * This can be achieved by sending a `PUT` request to the parent sequence with the correct order of `@id`s for sub-canvases.
+ * This would auto-update the `order` field of all the sub-canvases. 
+
+```json
+{"sequence": {"images": [{"@id": "id-of-canvas-1"}, {"@id": "id-of-canvas-2"}]}}
+```
