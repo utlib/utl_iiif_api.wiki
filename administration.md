@@ -1,3 +1,5 @@
+* Reference: https://iiif.library.utoronto.ca/presentation/v2/#!/Administration/RegisterPostAdmin
+
 * The API supports two levels of User management. 
  * Admin User
  * Staff User
