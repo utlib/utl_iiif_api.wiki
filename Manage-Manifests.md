@@ -1,3 +1,5 @@
+Reference: https://iiif.library.utoronto.ca/presentation/v2/#!/Manifest/ManifestByItemDelete
+
 # Table of Contents
 
 * [Create a Manifest](#create-a-manifest)
