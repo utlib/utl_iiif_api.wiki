@@ -82,3 +82,10 @@ IIIF Reference: http://iiif.io/api/presentation/2.1/#canvas
  ``` 
 {"annotation: {"hidden": true}} or {"annotationList: {"hidden": true}}
 ```
+* How to change the order of sub-annotations or annotationLists of a parent canvas?
+ * This can be achieved by sending a `PUT` request to the parent canvas with the correct order of `@id`s for sub-annotations and annotationLists.
+ * This would auto-update the `order` field of all the sub-annotations and annotationLists. 
+
+```json
+{"canvas": {"images": [{"@id": "id-of-annotation-1"}, {"@id": "id-of-annotation-2"}], "otherContent": [{"@id": "id-of-annotationList-1"}, {"@id": "id-of-annotationList-2"}]}}
+```
