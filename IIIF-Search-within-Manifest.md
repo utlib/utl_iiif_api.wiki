@@ -1,5 +1,7 @@
 IIIF Reference: http://iiif.io/api/search/1.0/#simple-lists
 
+Reference: https://iiif.library.utoronto.ca/presentation/v2/#!/IIIF_Search_API/SearchWithinManifestGet
+
 To search all `chars resource` annotations within manifest, send a `GET` request to `/{identifier}/manifest/search/?q={values}&motivation=something` 
 
 Other than q, which is recommended, all other parameters are optional in the request. 
