@@ -120,6 +120,9 @@ IIIF Reference: http://iiif.io/api/presentation/2.1/#manifest
 
 
 ## FAQ
+* How to create a manifest without an `@id`?
+ * A `POST` with no `@id` in the request body will simply use the `identifier` for that object to generate the `@id`.
+
 * How to hide a specific sub-sequence or range when viewing a manifest ?
  * This can be achieved by sending a `PUT` request to the object that needs to be hidden by updating the `hidden` property to `true`. 
  ``` 
