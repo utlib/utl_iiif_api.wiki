@@ -1,1 +1,1 @@
-Reference: https://iiif-dev.library.utoronto.ca/presentation/v2/#!/Discovery_ActivityStreams/DiscoveryGet2
+Reference: https://iiif.library.utoronto.ca/presentation/v2/#!/Discovery_ActivityStreams/DiscoveryGet2
