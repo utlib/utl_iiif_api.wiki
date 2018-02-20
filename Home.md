@@ -39,3 +39,4 @@
 *  [Search Annotations](search-annotations)
 *  [Search Annotation Lists](search-annotationLists)
 *  [Search Layers](search-layers)
+*  [Search Activities](search-activities)
