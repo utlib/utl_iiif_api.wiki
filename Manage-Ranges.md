@@ -1,3 +1,5 @@
+Reference: https://iiif.library.utoronto.ca/presentation/v2/#!/Range/RangeByItemGet
+
 # Table of Contents
 
 * [Create a Range](#create-a-range)
