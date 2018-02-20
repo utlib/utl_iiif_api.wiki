@@ -1,3 +1,11 @@
+# Table of Contents
+
+* [Create a Manifest](#create-a-manifest)
+* [Update a Manifest](#update-a-manifest)
+* [Delete a Manifest](#delete-a-manifest)
+* [View a Manifest](#view-a-manifest)
+* [FAQ](#faq)
+
 IIIF Reference: http://iiif.io/api/presentation/2.1/#manifest
 
 ## Create a Manifest
