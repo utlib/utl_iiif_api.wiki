@@ -1,8 +1,0 @@
-*  [Manage Collections](manage-collections)
-*  [Manage Manifests](manage-manifests)
-*  [Manage Sequences]()
-*  [Manage Ranges]()
-*  [Manage Canvases]()
-*  [Manage Annotations]()
-*  [Manage Annotation Lists]()
-*  [Manage Layers]()
