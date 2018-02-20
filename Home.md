@@ -7,11 +7,11 @@
 
 # [User Endpoints]()
 *  [Administration](administration)
-*  [Authentication]()
+*  [Authentication](authentication)
 
-# [IIIF Presentation API Endpoints]()
-*  [Manage Collections]()
-*  [Manage Manifests]()
+# [IIIF Presentation API Endpoints](Iiif presentation api endpoints)
+*  [Manage Collections](manage-collections)
+*  [Manage Manifests](manage-manifests)
 *  [Manage Sequences]()
 *  [Manage Ranges]()
 *  [Manage Canvases]()
