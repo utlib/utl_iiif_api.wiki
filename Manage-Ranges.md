@@ -58,6 +58,9 @@ IIIF Reference: http://iiif.io/api/presentation/2.1/#range
 
 
 ## FAQ
+* How to create a range without an `@id`?
+ * A `POST` with no `@id` in the request body will auto-generate a unique UUID `name` for that object with the provided `identifier`.
+
 * How to hide a specific sub-canvas or range when viewing a range ?
  * This can be achieved by sending a `PUT` request to the object that needs to be hidden by updating the `hidden` property to `true`. 
  ``` 
