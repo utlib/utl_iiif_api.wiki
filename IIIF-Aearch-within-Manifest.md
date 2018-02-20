@@ -1,4 +1,4 @@
-IIIF Reference: http://iiif.io/api/search/1.0/
+IIIF Reference: http://iiif.io/api/search/1.0/#simple-lists
 
 To search all `chars resource` annotations within manifest, send a `GET` request to `/{identifier}/manifest/search/?q={values}&motivation=something` 
 
