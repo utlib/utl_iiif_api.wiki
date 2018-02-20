@@ -111,4 +111,9 @@ IIIF Reference: http://iiif.io/api/presentation/2.1/#manifest
 * A single manifest can be viewed at `/{identifier}/maniest`. This lists all sub-collections and manifests that have the requested manifest `@id` in their `belongsTo` field. 
 
 
- 
+## FAQ
+* How to hide a specific sub-sequence or range when viewing a manifest ?
+ * This can be achieved by sending a `PUT` request to the object that needs to be hidden by updating the `hidden` property to `true`. 
+```json
+{"sequence: {"hidden": true}} or {"range: {"hidden": true}}
+```
