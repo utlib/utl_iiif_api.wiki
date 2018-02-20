@@ -8,7 +8,7 @@
 * Apart from performing actions on objects, admin users can create/update/delete accounts for `Staff` users.
 
 ## Staff Users
-* Staff users have full access to perform any authenticated requests on any objects that they `own`. This is identified by the internal property `ownedBy` in an object. A newly created object will have the staff user who sent the request as the owner. Additional `PUT` and `DELETE` requests on that object can only be performed by that staff user.
+* Staff users have full access to perform any authenticated requests on any objects that they own. This is identified by the internal property `ownedBy` in an object. A newly created object will have the staff user who sent the request as the owner. Additional `PUT` and `DELETE` requests on that object can only be performed by that staff user.
 
 ## FAQ
 * How to share an object with multiple staff users ?
