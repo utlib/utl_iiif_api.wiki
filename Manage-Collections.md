@@ -1,3 +1,5 @@
+Reference: https://iiif.library.utoronto.ca/presentation/v2/#!/Collection/CollectionsGet
+
 # Table of Contents
 
 * [Create a Collection](#create-a-collection)
