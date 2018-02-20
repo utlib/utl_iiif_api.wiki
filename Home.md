@@ -9,7 +9,7 @@
 *  [Administration](administration)
 *  [Authentication](authentication)
 
-# [IIIF Presentation API Endpoints](Iiif presentation api endpoints)
+# [IIIF Presentation API Endpoints]()
 *  [Manage Collections](manage-collections)
 *  [Manage Manifests](manage-manifests)
 *  [Manage Sequences]()
