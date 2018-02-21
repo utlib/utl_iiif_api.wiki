@@ -135,5 +135,8 @@ IIIF Reference: http://iiif.io/api/presentation/2.1/#manifest
  * This would auto-update the `order` field of all the sub-sequences and ranges. 
 
 ```json
-{"manifest": {"sequences": [{"@id": "id-of-sequence-1"}, {"@id": "id-of-sequence-2"}], "structures": [{"@id": "id-of-range-1"}, {"@id": "id-of-range-2"}]}}
+{"manifest": {
+ "sequences": [{"@id": "id-of-sequence-1"}, {"@id": "id-of-sequence-2"}], 
+ "structures": [{"@id": "id-of-range-1"}, {"@id": "id-of-range-2"}]
+}}
 ```
