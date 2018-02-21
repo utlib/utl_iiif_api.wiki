@@ -76,5 +76,7 @@ IIIF Reference: http://iiif.io/api/presentation/2.1/#annotation-list
  * This would auto-update the `order` field of all the sub-annotations. 
 
 ```json
-{"annotationList": {"resources": [{"@id": "id-of-annotation-1"}, {"@id": "id-of-annotation-2"}]}}
+{"annotationList": {
+ "resources": [{"@id": "id-of-annotation-1"}, {"@id": "id-of-annotation-2"}]
+}}
 ```
