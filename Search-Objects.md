@@ -24,7 +24,7 @@ The search will perform a `Case insensitive` `contains in` query.
 * A search result will give a list of matching objects. 
 * (eg): A search on canvases would give 
 
-```
+```json
 [
   {
     "@id": "http://localhost:8000/b28928118/canvas/c0",
