@@ -92,5 +92,8 @@ IIIF Reference: http://iiif.io/api/presentation/2.1/#canvas
  * This would auto-update the `order` field of all the sub-annotations and annotationLists. 
 
 ```json
-{"canvas": {"images": [{"@id": "id-of-annotation-1"}, {"@id": "id-of-annotation-2"}], "otherContent": [{"@id": "id-of-annotationList-1"}, {"@id": "id-of-annotationList-2"}]}}
+{"canvas": {
+ "images": [{"@id": "id-of-annotation-1"}, {"@id": "id-of-annotation-2"}], 
+ "otherContent": [{"@id": "id-of-annotationList-1"}, {"@id": "id-of-annotationList-2"}]
+}}
 ```
