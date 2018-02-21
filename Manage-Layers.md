@@ -61,5 +61,7 @@ IIIF Reference: http://iiif.io/api/presentation/2.1/#layer
  * This would auto-update the `order` field of all the sub-annotationLists. 
 
 ```json
-{"layer": {"otherContent": [{"@id": "id-of-annotationList-1"}, {"@id": "id-of-annotationList-2"}]}}
+{"layer": {
+ "otherContent": [{"@id": "id-of-annotationList-1"}, {"@id": "id-of-annotationList-2"}]
+}}
 ```
