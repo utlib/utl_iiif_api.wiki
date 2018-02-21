@@ -37,4 +37,5 @@
 # IIIF Image Endpoints
 *  [Upload Images](upload-image)
 
-# [Search Endpoints](search-objects)
+# Search Endpoints
+*  [Search Objects](search-objects)
