@@ -89,5 +89,8 @@ IIIF Reference: http://iiif.io/api/presentation/2.1/#collection
  * This would auto-update the `order` field of all the sub-collections and manifests. 
 
 ```json
-{"collection": {"collections": [{"@id": "id-of-collection-1"}, {"@id": "id-of-collection-2"}], "manifests": [{"@id": "id-of-manifest-1"}, {"@id": "id-of-manifest-2"}]}}
+{"collection": {
+ "collections": [{"@id": "id-of-collection-1"}, {"@id": "id-of-collection-2"}], 
+ "manifests": [{"@id": "id-of-manifest-1"}, {"@id": "id-of-manifest-2"}]
+}}
 ```
