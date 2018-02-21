@@ -34,7 +34,7 @@ An `Activity` contains all the relevant information of the request and response.
       "@type": "oa:Annotation"
     }
   },
-  "responseStatus": 200,
+  "responseCode": 200,
   "startTime": "2017-12-18T15:07:02.731",
   "endTime": "2017-12-18T15:07:02.993"
 }
