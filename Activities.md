@@ -39,3 +39,8 @@ An `Activity` contains all the relevant information of the request and response.
   "endTime": "2017-12-18T15:07:02.993"
 }
 ```
+
+
+An `Activity` can be deleted by sending a `DELETE` request to `/activity/{id}`. **This action can only be performed by an `Admin` user.**
+
+Similarly,  all `Activities` can be deleted by sending a `DELETE` request to `/activity`. **This action can only be performed by an `Admin` user.**
