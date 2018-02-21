@@ -19,4 +19,5 @@ IIIF Recommended URI Patterns: http://iiif.io/api/presentation/2.1/#a-summary-of
 | Content	| {scheme}://{host}/{prefix}/{identifier}/res/{name}.{format} |
 
 
-(Example): An `@id` of `http://example.org/iiif/book1/annotation/anno1` will be transformed in to `http://localhost/presentation/book1/annotation/anno1` given that the value for `IIIF_BASE_URL` in the settings is `http://localhost/presentation`.
+* (Example): 
+ * An `@id` of `http://example.org/iiif/book1/annotation/anno1` will be transformed in to `http://localhost/presentation/book1/annotation/anno1` given that the value for `IIIF_BASE_URL` in the settings is `http://localhost/presentation`.
