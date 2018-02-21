@@ -74,5 +74,7 @@ IIIF Reference: http://iiif.io/api/presentation/2.1/#range
  * It is important to update the `members` property rather than the individual `canvases` and `ranges` property.
 
 ```json
-{"range": {"members": [{"@id": "id-of-canvas-1"}, {"@id": "id-of-range-2"}]}}
+{"range": {
+ "members": [{"@id": "id-of-canvas-1"}, {"@id": "id-of-range-2"}]
+}}
 ```
