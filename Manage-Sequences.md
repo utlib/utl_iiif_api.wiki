@@ -74,5 +74,7 @@ IIIF Reference: http://iiif.io/api/presentation/2.1/#sequence
  * This would auto-update the `order` field of all the sub-canvases. 
 
 ```json
-{"sequence": {"images": [{"@id": "id-of-canvas-1"}, {"@id": "id-of-canvas-2"}]}}
+{"sequence": {
+ "images": [{"@id": "id-of-canvas-1"}, {"@id": "id-of-canvas-2"}]
+}}
 ```
