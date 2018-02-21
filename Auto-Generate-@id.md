@@ -1,4 +1,4 @@
-The API will auto-generate the `@id` for an object it not provided or will transform the given `@id` to match the recommended pattern in the IIIF spec. 
+The API will auto-generate the `@id` for an object if not provided or will transform the given `@id` to match the recommended pattern in the IIIF spec. 
 
 The `@id` will be parsed and transformed to match the `IIIF_BASE_URL` given in the app settings.
 
