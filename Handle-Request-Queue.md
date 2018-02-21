@@ -7,7 +7,7 @@ QUEUE_RUNNER = 'THREAD' # The method for processing background taks in Queue sys
 BROKER_URL = 'redis://localhost:6379' # Config only if QUEUE_RUNNER is set to "CELERY". RabbitMQ, Redis or any compatible other broker.
 ```
 
-If queuing is enabled for any method (`POST`, `PUT` or `DELETE`), the client will receive an immediate `202 Request Accepted` response from the API with the following response. 
+If queuing is enabled for any method (`POST`, `PUT` or `DELETE`), the client will receive an immediate `202 Request Accepted` response from the API as follows. 
 ```json
 {
     "status": "http://localhost:8000/queue/5a8da2763b0eb706ca4e100c",
