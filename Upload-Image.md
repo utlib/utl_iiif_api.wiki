@@ -14,7 +14,7 @@ LORIS_DIRECTORY = "/home/rajakumaj/IIIFAPI/Images/" # The base path of the syste
 LORIS_URL = 'https://iiif.library.utoronto.ca/image/v2/' # The base url for images being served from Loris. Overide this vale in production.
 ```
 
-(Example): Give the above settings and request, the image will be uploaded to `/home/rajakumaj/IIIFAPI/Images/shiba.jpg` and the client will receive the following response.
+(Example): Given the above settings and request, the image will be uploaded to `/home/rajakumaj/IIIFAPI/Images/shiba.jpg` and the client will receive the following response.
 ```json
 {
   "url": "https://iiif.library.utoronto.ca/image/v2/shibu.jpg"
