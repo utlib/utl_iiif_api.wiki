@@ -33,6 +33,7 @@
 ```
 * This would add the `NEW STAFF` to the existing list of usernames under each of the given Collections and Manifests recursively to its children too. 
 * In order to remove a username, a request must be sent with the value of `action` being `REMOVE` instead of `ADD`.  
+* **NOTE: The list in `collections` will only update its sub-collections and manifests. It won't update any of its sub-collection's manifests.**
 
 ## FAQ
 * How to share an object with multiple staff users ?
