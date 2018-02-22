@@ -41,3 +41,7 @@
 
 * How to block access to an object from all staff users ?
  * An admin user can update the `ownedBy` field to be an empty list. This will make the object editable only by an admin user. 
+
+* How to view all objects owned by a specific staff user ?
+ * This can be achieved by sending a search query to the object. 
+ * (eg): To view all manifests that a staff user has permissions, `/search/manifest/?ownedBy%3Dstaffusername`. This would result in a list of manifests.
