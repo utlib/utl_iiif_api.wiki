@@ -5,6 +5,15 @@
   * it will be used by an OA and IIIF-compliant Omeka image viewer and annotator plugin as well as support an OA import/export Omeka plugin and
   * it will support a series of experiments with a collation application ([Viscoll](https://viscoll.library.utoronto.ca/dashboard)) that will support manuscript scholars’ needs to visualize the physical construction of codices. 
 
+# Initial Setup
+* [Dependencies](dependencies)
+* [Installation](installation)
+* [Development](development)
+* [Testing](testing)
+* [Deployment](deployment)
+* [Endpoints Documentation](endpoints-documentation)
+
+
 # Interactive Documentation
 * https://iiif.library.utoronto.ca/presentation/v2
 
