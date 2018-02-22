@@ -13,7 +13,7 @@
 * Staff users have full access to perform any authenticated requests on any objects that they own. This is identified by the internal property `ownedBy` in an object. A newly created object will have the staff user who sent the request as the owner. Additional `PUT` and `DELETE` requests on that object can only be performed by that staff user.
 
 ## Staff User Permissions
-* Reference: http://localhost:8000/#!/Administration/UpdatePermission
+* Reference: https://iiif.library.utoronto.ca/presentation/v2/#!/Administration/UpdatePermission
 * Each object has a `belongsTo` field which is a list of staff usernames who have `POST`, `PUT` and `DELETE` access to that object. 
 * In order to update all children objects under a Collection or Manifest, an `admin` user can perform a `PUT` request to `/auth/admin/updatePermission` with the following body.
 
