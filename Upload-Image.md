@@ -7,7 +7,7 @@
 LORIS_DIRECTORY = "/home/rajakumaj/IIIFAPI/Images/" # The base path of the system directory where LORIS stores all images. Overide this vale in production.
 LORIS_URL = 'https://iiif.library.utoronto.ca/image/v2/' # The base url for images being served from Loris. Overide this vale in production.
 ```
-* Add the following snippet in the `swagger.json` open api specification found under `static/templates` folder. 
+* Add the following snippet in the `swagger.json` open api specification found under `static/templates` folder. This would add the endpoint to the interactive documentation found at the root url. 
 
 ```json
        {"/images":{
