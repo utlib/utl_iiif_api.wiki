@@ -1,4 +1,4 @@
-This feature is disabled by default. Follow these steps to enable.
+**This feature is disabled by default. Follow these steps to enable.**
 
 # Enable Image Upload
 * Config the following in the app settings.
