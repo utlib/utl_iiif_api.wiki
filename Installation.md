@@ -13,6 +13,8 @@
     coverage = "*"
     "django-extensions" = "*"
     Django = "==1.9"
+    "nose-watch" = "*"
+    celery = "*"
     ```
 
 ### 2. Download and Setup Virtual Environment
